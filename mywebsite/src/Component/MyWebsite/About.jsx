@@ -3,7 +3,7 @@ import aboutImg from './Images/about.jpg'
 function About() {
     return (
         <>
-            <section className="container-fluid mb-3">
+            <section className="container-fluid mb-3 px-3">
                 <div className="row">
                     <div className="col-sm-6">
                         <h2>About Us</h2>

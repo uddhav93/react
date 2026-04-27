@@ -4,6 +4,7 @@ import home1 from './Images/Stationary.jpg'
 import Categories from './Categories';
 import Product from './Product';
 import About from './About';
+import Testimonial from '../Testimonial';
 
 function Home() {
     let secstyle = {
@@ -25,9 +26,15 @@ function Home() {
                 <button className="btn btn-info">Know More</button>
             </section>
             <br />
-            <Categories/>
-            <Product/>
             <About/>
+            <br />
+            <Categories/>
+            <br />
+            <Product/>
+            <br />
+            <Testimonial/>
+            <br />
+            
         </>
     )
 }

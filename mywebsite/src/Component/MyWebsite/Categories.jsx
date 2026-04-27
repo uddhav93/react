@@ -8,7 +8,7 @@ function Categories() {
     return (
         <>
 
-            <section className="container-fluid">
+            <section className="container-fluid px-3">
                 <h2 className='text-center'>Our Category</h2>
                 <div className="row mt-3">
                     <div className="col-sm-3">
